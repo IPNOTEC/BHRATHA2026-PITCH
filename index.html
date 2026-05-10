@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>BHRATHA Developers — Verified Real Estate Network Pitch Deck</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --saffron:#FF9933;--saffron-deep:#C96D00;--navy:#000080;--navy-deep:#00004A;--green:#138808;--green-deep:#0B5E06;--ivory:#F8F5EE;--paper:#FFFFFF;--line:#D9D1BF;--ink:#0D0D1A;--muted:#66677A;--soft:#F0ECE2;--red:#9B0000;--gold:#B8860B;
+  --font-head:'Sora',sans-serif;--font-body:'Noto Sans',sans-serif;--font-mono:'IBM Plex Mono',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--ivory);font-family:var(--font-body);color:var(--ink);line-height:1.55;font-size:15px;overflow-x:hidden}
+.deck{max-width:1120px;margin:0 auto;background:var(--paper);box-shadow:0 20px 80px rgba(0,0,30,.12)}
+.tricolor{height:7px;display:flex;position:sticky;top:0;z-index:20}.tricolor div{flex:1}.s{background:var(--saffron)}.w{background:#fff}.g{background:var(--green)}
+.topbar{height:60px;background:var(--navy);display:flex;align-items:center;justify-content:space-between;padding:0 22px;position:sticky;top:7px;z-index:18;color:white}
+.brand{display:flex;gap:12px;align-items:center}.mark{width:34px;height:34px;border-radius:7px;background:var(--saffron);display:grid;place-items:center;color:var(--navy);font-family:var(--font-head);font-weight:800}.bt{font-family:var(--font-head);font-weight:800}.bt span{color:var(--saffron)}.bs{font-family:var(--font-mono);font-size:8px;letter-spacing:.14em;color:rgba(255,255,255,.45);text-transform:uppercase}.tag{font-family:var(--font-mono);font-size:10px;color:rgba(255,255,255,.7);border:1px solid rgba(255,153,51,.5);padding:5px 10px;border-radius:999px}
+.slide{min-height:720px;padding:54px 58px;border-bottom:1px solid var(--line);position:relative;overflow:hidden}.slide.compact{min-height:auto}.slide-no{position:absolute;right:28px;bottom:22px;font-family:var(--font-mono);font-size:11px;color:#999}.eyebrow{font-family:var(--font-mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--saffron-deep);font-weight:700;margin-bottom:12px;display:flex;align-items:center;gap:8px}.eyebrow:before{content:'';width:26px;height:2px;background:var(--saffron)}
+h1{font-family:var(--font-head);font-size:58px;line-height:1.03;letter-spacing:-.045em;color:var(--navy);max-width:860px}h2{font-family:var(--font-head);font-size:38px;line-height:1.1;letter-spacing:-.035em;color:var(--ink);margin-bottom:16px}h3{font-family:var(--font-head);font-size:20px;letter-spacing:-.02em;margin-bottom:8px}.lead{font-size:20px;color:var(--muted);max-width:800px;margin-top:18px}.bigline{font-family:var(--font-head);font-size:28px;color:var(--green);font-weight:800;margin-top:24px}
+.grid{display:grid;gap:16px}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px}.navy-card{background:var(--navy);color:white;border:none}.saffron-card{background:#FFF3E4;border-color:#FFD6A8}.green-card{background:#ECF9EA;border-color:#BEE8B8}.muted-card{background:var(--soft)}
+.metric{font-family:var(--font-head);font-size:34px;font-weight:800;color:var(--navy);letter-spacing:-.035em}.metric.green{color:var(--green)}.metric.orange{color:var(--saffron-deep)}.label{font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}.small{font-size:12px;color:var(--muted)}.mono{font-family:var(--font-mono)}
+.table{width:100%;border-collapse:collapse;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:13px}.table th{background:var(--navy);color:white;text-align:left;font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:12px}.table td{border-top:1px solid var(--line);padding:12px;vertical-align:top}.table tr:nth-child(even) td{background:#FBFAF7}.right{text-align:right}.ok{color:var(--green);font-weight:800}.bad{color:#A33;font-weight:800}.warn{color:var(--saffron-deep);font-weight:800}
+.flow{display:flex;align-items:center;gap:10px;margin:24px 0}.node{flex:1;border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center;background:white}.node b{font-family:var(--font-head);font-size:14px;color:var(--navy)}.arrow{color:var(--saffron-deep);font-size:22px;font-weight:800}
+.bar-wrap{height:14px;background:var(--soft);border-radius:99px;overflow:hidden;border:1px solid var(--line)}.bar{height:100%;background:linear-gradient(90deg,var(--saffron),var(--green));border-radius:99px}.chart{display:grid;gap:12px;margin-top:16px}.chart-row{display:grid;grid-template-columns:160px 1fr 80px;align-items:center;gap:10px;font-size:13px}.donut{width:170px;height:170px;border-radius:50%;background:conic-gradient(var(--saffron) 0 35%,var(--navy) 35% 65%,var(--green) 65% 83%,#B8860B 83% 93%,#ccc 93% 100%);display:grid;place-items:center}.donut-inner{width:102px;height:102px;border-radius:50%;background:white;display:grid;place-items:center;text-align:center}.stamp{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:118px;height:118px;border:3px double var(--red);border-radius:10px;transform:rotate(-6deg);color:var(--red);font-family:var(--font-mono);font-weight:800;background:rgba(255,255,255,.9);margin-top:30px}.pill{display:inline-block;border-radius:999px;background:var(--navy);color:white;padding:6px 10px;font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;margin:3px}.pill.green{background:var(--green)}.pill.orange{background:var(--saffron-deep)}
+.hero-bg{position:absolute;right:-120px;top:-80px;width:430px;height:430px;background:radial-gradient(circle,rgba(255,153,51,.28),rgba(255,153,51,0) 65%);border-radius:50%}.quote{border-left:5px solid var(--saffron);padding:18px 20px;background:#FFF8EF;border-radius:0 12px 12px 0;font-family:var(--font-head);font-size:22px;font-weight:700;color:var(--navy)}
+@media(max-width:760px){.deck{box-shadow:none}.topbar{padding:0 14px}.tag{display:none}.slide{padding:34px 18px;min-height:auto}h1{font-size:38px}h2{font-size:28px}.lead{font-size:16px}.g2,.g3,.g4{grid-template-columns:1fr}.flow{flex-direction:column}.arrow{transform:rotate(90deg)}.chart-row{grid-template-columns:100px 1fr 54px}.table{font-size:12px}.table th,.table td{padding:9px}.donut{width:140px;height:140px}.donut-inner{width:84px;height:84px}.topbar{position:static}.tricolor{position:static}}
+@media print{body{background:white}.deck{box-shadow:none}.topbar,.tricolor{position:static}.slide{page-break-after:always;min-height:700px}.slide-no{display:none}}
+</style>
+</head>
+<body>
+<div class="deck">
+<div class="tricolor"><div class="s"></div><div class="w"></div><div class="g"></div></div>
+<header class="topbar"><div class="brand"><div class="mark">B</div><div><div class="bt">bhratha<span>.dev</span></div><div class="bs">Verified Real Estate Network</div></div></div><div class="tag">Pitch Deck · Grant Ready</div></header>
+
+<section class="slide">
+  <div class="hero-bg"></div>
+  <div class="eyebrow">BHRATHA DEVELOPERS PVT LTD</div>
+  <h1>India needs a verified property transaction network — not another listing website.</h1>
+  <p class="lead">BHRATHA builds a PIN-code based real-estate trust layer: verified documents, verified local operators, milestone tracking, buyer/seller communication, and transaction readiness.</p>
+  <div class="bigline">7% success commission on transaction value, justified by verification, milestone management and one Smart Room handover setup included after closure.</div>
+  <div class="stamp"><div style="font-size:28px">✓</div><div>BHRATHA</div><div style="font-size:12px">VERIFIED</div></div>
+  <div class="slide-no">01</div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">Problem</div><h2>Property discovery is digital. Trust is still manual.</h2>
+  <div class="grid g3">
+    <div class="card"><div class="metric orange">Noise</div><h3>Duplicate & weak listings</h3><p class="small">Buyers waste time on unavailable, unverified, or broker-recycled inventory.</p></div>
+    <div class="card"><div class="metric orange">Risk</div><h3>Document uncertainty</h3><p class="small">Title, khata, tax, RERA, EC, owner consent and site verification remain fragmented.</p></div>
+    <div class="card"><div class="metric orange">No SLA</div><h3>Zero milestone visibility</h3><p class="small">Users do not know whether documents are uploaded, checked, discussed, or ready for sale.</p></div>
+  </div>
+  <div class="quote" style="margin-top:28px">The buyer does not need more options. The buyer needs fewer lies.</div>
+  <div class="slide-no">02</div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">Solution</div><h2>BHRATHA is a transaction-readiness engine.</h2>
+  <div class="flow"><div class="node"><b>PIN Search</b><br><span class="small">Buyer or seller starts with location</span></div><div class="arrow">→</div><div class="node"><b>Verification Vault</b><br><span class="small">Docs, site proof, owner data</span></div><div class="arrow">→</div><div class="node"><b>Milestone Maker</b><br><span class="small">Every action visible</span></div><div class="arrow">→</div><div class="node"><b>Enable Sale</b><br><span class="small">Only when ready</span></div></div>
+  <table class="table"><tr><th>Layer</th><th>What BHRATHA does</th><th>User benefit</th></tr><tr><td>Buyer</td><td>PIN/budget search, verified enquiry, member call routing</td><td>Less fraud, less noise</td></tr><tr><td>Seller</td><td>Document upload, property discussion, sale-readiness score</td><td>Cleaner sale process</td></tr><tr><td>Member</td><td>Local PIN operator with knowledge test, office readiness and accountable post email</td><td>Ground verification network</td></tr></table>
+  <div class="slide-no">03</div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">Business Model</div><h2>Simple revenue: 7% success commission.</h2>
+  <div class="grid g2">
+    <div class="card navy-card"><div class="label" style="color:rgba(255,255,255,.55)">Platform Commission</div><div class="metric" style="color:var(--saffron)">7%</div><p>Charged on successful transaction value irrespective of property category.</p></div>
+    <div class="card green-card"><div class="label">Included Value Stack</div><div class="metric green">Smart Room</div><p class="small">One BHRATHA Smart Room handover setup after closure: QR property profile, digital document access point, visit/asset log, basic smart-readiness and managed internet activation support.</p></div>
+  </div>
+  <table class="table" style="margin-top:20px"><tr><th>Transaction Value</th><th class="right">BHRATHA 7%</th><th class="right">Estimated Local Member Share</th><th class="right">BHRATHA Gross Retained</th></tr><tr><td>₹50,00,000</td><td class="right">₹3,50,000</td><td class="right">₹1,05,000</td><td class="right ok">₹2,45,000</td></tr><tr><td>₹1,00,00,000</td><td class="right">₹7,00,000</td><td class="right">₹2,10,000</td><td class="right ok">₹4,90,000</td></tr><tr><td>₹2,00,00,000</td><td class="right">₹14,00,000</td><td class="right">₹4,20,000</td><td class="right ok">₹9,80,000</td></tr><tr><td>₹5,00,00,000</td><td class="right">₹35,00,000</td><td class="right">₹10,50,000</td><td class="right ok">₹24,50,000</td></tr></table>
+  <p class="small" style="margin-top:12px">Note: 7% is premium compared with common Indian brokerage norms, so BHRATHA must justify it as a managed verification + transaction-readiness service, not ordinary brokerage.</p>
+  <div class="slide-no">04</div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">Unit Economics</div><h2>One closed ₹1 Cr deal can fund a local operating pod.</h2>
+  <div class="grid g3">
+    <div class="card"><div class="label">Average Transaction Assumption</div><div class="metric">₹1 Cr</div><p class="small">Blended property value for early Bengaluru / Karnataka operations.</p></div>
+    <div class="card"><div class="label">Revenue Per Closed Deal</div><div class="metric green">₹7L</div><p class="small">7% of transaction value.</p></div>
+    <div class="card"><div class="label">Contribution after Direct Cost</div><div class="metric orange">~₹3.6L</div><p class="small">After member share, verification, Smart Room setup, managed internet support and admin/platform cost.</p></div>
+  </div>
+  <table class="table" style="margin-top:20px"><tr><th>Per ₹1 Cr Transaction</th><th class="right">Amount</th><th>Logic</th></tr><tr><td>Gross BHRATHA Commission</td><td class="right">₹7,00,000</td><td>7% of transaction value</td></tr><tr><td>Local Member / Operator Share</td><td class="right">₹2,10,000</td><td>30% of commission to create strong field incentive</td></tr><tr><td>Verification + Legal Ops Reserve</td><td class="right">₹35,000</td><td>Document checks, site visit, evidence vault</td></tr><tr><td>Smart Room Handover Setup</td><td class="right">₹45,000</td><td>QR property profile, digital document access point, visit/asset log, basic smart-readiness setup</td></tr><tr><td>Managed Internet / Network Support</td><td class="right">₹18,000</td><td>Starter internet activation support / managed Wi-Fi allowance where feasible</td></tr><tr><td>Customer Support + Admin</td><td class="right">₹20,000</td><td>Calls, milestone tracking, payment/admin ops</td></tr><tr><td>Payment / Platform / Misc.</td><td class="right">₹10,000</td><td>Gateway, hosting allocation, audit trail</td></tr><tr><td><b>Estimated Gross Contribution</b></td><td class="right ok"><b>₹3,62,000</b></td><td><b>~52% contribution margin</b></td></tr></table>
+  <div class="slide-no">05</div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">Scale Math</div><h2>The model becomes powerful at low volume.</h2>
+  <div class="chart">
+    <div class="chart-row"><b>5 deals / month</b><div class="bar-wrap"><div class="bar" style="width:18%"></div></div><span>₹35L rev</span></div>
+    <div class="chart-row"><b>10 deals / month</b><div class="bar-wrap"><div class="bar" style="width:36%"></div></div><span>₹70L rev</span></div>
+    <div class="chart-row"><b>25 deals / month</b><div class="bar-wrap"><div class="bar" style="width:90%"></div></div><span>₹1.75Cr rev</span></div>
+  </div>
+  <table class="table" style="margin-top:24px"><tr><th>Monthly Closed Deals</th><th class="right">GMV</th><th class="right">7% Revenue</th><th class="right">Estimated Contribution</th></tr><tr><td>5</td><td class="right">₹5 Cr</td><td class="right">₹35 L</td><td class="right ok">₹18.10 L</td></tr><tr><td>10</td><td class="right">₹10 Cr</td><td class="right">₹70 L</td><td class="right ok">₹36.20 L</td></tr><tr><td>25</td><td class="right">₹25 Cr</td><td class="right">₹1.75 Cr</td><td class="right ok">₹90.50 L</td></tr></table>
+  <p class="small" style="margin-top:12px">Conservative assumption: ₹1 Cr average transaction value. Actual commercial/land deals can materially lift GMV.</p>
+  <div class="slide-no">06</div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">Competitive Landscape</div><h2>BHRATHA should not fight portals on listing volume.</h2>
+  <table class="table"><tr><th>Player Type</th><th>Examples</th><th>Strength</th><th>Gap BHRATHA attacks</th></tr><tr><td>Property portals</td><td>MagicBricks, 99acres, Housing.com</td><td>Large search inventory</td><td>Weak transaction accountability after lead generation</td></tr><tr><td>Broker networks</td><td>Local brokers, Square Yards, regional agencies</td><td>Sales execution and relationships</td><td>Fragmented trust, no uniform milestone visibility</td></tr><tr><td>No-brokerage platforms</td><td>NoBroker-style models</td><td>Cost-saving positioning</td><td>Less suited for complex verified land/commercial/local deals</td></tr><tr><td>Legal/document vendors</td><td>Lawyers, RERA consultants, property verification firms</td><td>Specialized checks</td><td>Not integrated into discovery + sale-readiness workflow</td></tr><tr><td><b>BHRATHA</b></td><td><b>PIN-code verified network</b></td><td><b>Local operator + vault + milestone + transaction readiness</b></td><td><b>Turns property trust into a product</b></td></tr></table>
+  <div class="grid g3" style="margin-top:20px"><div class="card green-card"><h3>Moat 1</h3><p>PIN-code operator exclusivity and local proof network.</p></div><div class="card green-card"><h3>Moat 2</h3><p>Document + milestone trail before property is sale-enabled.</p></div><div class="card green-card"><h3>Moat 3</h3><p>Smart Room handover creates a physical-digital property identity after closure.</p></div></div>
+  <div class="slide-no">07</div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">Product Stack</div><h2>Full tech stack needed for a real business, not a demo.</h2>
+  <div class="grid g2">
+    <div class="card"><h3>Core Modules</h3><span class="pill">PIN Search</span><span class="pill">Buyer/Seller CRM</span><span class="pill">Document Vault</span><span class="pill">Milestone Maker</span><span class="pill">Payment</span><span class="pill">Member Console</span><span class="pill">Certificate Engine</span><span class="pill">Admin Dashboard</span></div>
+    <div class="card"><h3>Verification Modules</h3><span class="pill green">RERA Check</span><span class="pill green">Property Docs</span><span class="pill green">Site Visit Log</span><span class="pill green">Office Readiness</span><span class="pill green">Audit Trail</span><span class="pill green">Smart Room Activation</span></div>
+  </div>
+  <div class="flow"><div class="node"><b>Prototype</b><br><span class="small">HTML + flow validation</span></div><div class="arrow">→</div><div class="node"><b>MVP</b><br><span class="small">Auth, vault, admin, payments</span></div><div class="arrow">→</div><div class="node"><b>Pilot</b><br><span class="small">25 PINs, 100 properties</span></div><div class="arrow">→</div><div class="node"><b>Scale</b><br><span class="small">Karnataka network</span></div></div>
+  <div class="slide-no">08</div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">Grant Ask</div><h2>Realistic grant ask: ₹55 Lakhs minimum.</h2>
+  <p class="lead">This is the minimum requirement to build the full MVP stack, onboard a minimal team, and run a controlled Karnataka pilot. A separate ₹30L strategic reserve is recommended for time-saving hires, specialist onboarding, urgent compliance work and faster market access.</p>
+  <div class="grid g2" style="align-items:center;margin-top:24px">
+    <div><div class="donut"><div class="donut-inner"><b>₹55L</b><br><span class="small">minimum build ask</span></div></div><p class="small" style="margin-top:12px"><b>Reserve recommended:</b> ₹30L for immediate time-saving opportunities and critical onboarding.</p></div>
+    <div><table class="table"><tr><th>Minimum Grant Use</th><th class="right">Amount</th><th class="right">%</th></tr><tr><td>Product & Engineering</td><td class="right">₹18L</td><td class="right">33%</td></tr><tr><td>Compliance, Legal, Verification SOP</td><td class="right">₹8L</td><td class="right">15%</td></tr><tr><td>Ops Team + Field Member Onboarding</td><td class="right">₹10L</td><td class="right">18%</td></tr><tr><td>Smart Room Pilot + Property Identity</td><td class="right">₹7L</td><td class="right">13%</td></tr><tr><td>Marketing, Sales, Partner Acquisition</td><td class="right">₹6L</td><td class="right">11%</td></tr><tr><td>Cloud, Tools, Security, Admin</td><td class="right">₹6L</td><td class="right">11%</td></tr></table><table class="table" style="margin-top:14px"><tr><th>Strategic Reserve</th><th class="right">Amount</th><th>Purpose</th></tr><tr><td>Immediate time-saving opportunities</td><td class="right">₹30L</td><td>Fast hiring, specialist onboarding, compliance acceleration, pilot partnerships, paid integrations, urgent field execution.</td></tr></table></div>
+  </div>
+  <div class="slide-no">09</div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">Lean Team</div><h2>Minimal employees. Maximum accountable output.</h2>
+  <table class="table"><tr><th>Role</th><th>Count</th><th>Purpose</th><th>12-Month Cost Estimate</th></tr><tr><td>Founder / Product Owner</td><td>1</td><td>Vision, partnerships, product control</td><td>Founder-led / low cash</td></tr><tr><td>Full-stack Engineer</td><td>1</td><td>App, admin, payment, vault, APIs</td><td>₹18L</td></tr><tr><td>Backend / Security Contractor</td><td>Part-time</td><td>Auth, audit trail, data protection, cloud</td><td>₹8L</td></tr><tr><td>Ops + Verification Manager</td><td>1</td><td>Member onboarding, SOP, docs, calls</td><td>₹9L</td></tr><tr><td>Legal / RERA Advisor</td><td>Retainer</td><td>Compliance, templates, risk guardrails</td><td>₹6L</td></tr><tr><td>Field Verification Partners</td><td>Variable</td><td>Paid per property / per PIN</td><td>Success-linked</td></tr></table>
+  <div class="quote" style="margin-top:24px">The first version should be operationally boring, legally careful, and commercially sharp.</div>
+  <div class="slide-no">10</div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">12-Month Milestones</div><h2>Grant outcome must be measurable.</h2>
+  <table class="table"><tr><th>Month</th><th>Milestone</th><th>Success Metric</th></tr><tr><td>0–2</td><td>Legal architecture, SOPs, transaction templates, data policy</td><td>Ready to pilot without reckless claims</td></tr><tr><td>2–4</td><td>MVP build: auth, document vault, milestone maker, admin, payment</td><td>Production pilot app live</td></tr><tr><td>4–6</td><td>Onboard 25 PIN-code members / operators</td><td>25 accountable local posts</td></tr><tr><td>6–9</td><td>List 100 verified properties</td><td>100 properties with document status + owner consent</td></tr><tr><td>9–12</td><td>Close first 5–10 paid transactions</td><td>₹5–10 Cr GMV target</td></tr></table>
+  <div class="grid g3" style="margin-top:20px"><div class="card"><div class="metric green">100</div><p class="small">Verified property profiles</p></div><div class="card"><div class="metric green">25</div><p class="small">PIN posts activated</p></div><div class="card"><div class="metric green">₹5–10Cr</div><p class="small">Pilot GMV target</p></div></div>
+  <div class="slide-no">11</div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">Closing</div><h2>BHRATHA’s unique position</h2>
+  <p class="lead">The real-estate internet solved visibility. It did not solve trust. BHRATHA becomes the local operating system for verified property readiness — PIN by PIN, member by member, milestone by milestone.</p>
+  <div class="grid g3" style="margin-top:30px"><div class="card navy-card"><h3>Trust Layer</h3><p>Verified documents, accountable member, audit trail.</p></div><div class="card saffron-card"><h3>Transaction Layer</h3><p>7% success commission only when value is created.</p></div><div class="card green-card"><h3>Physical-Digital Layer</h3><p>Smart Room setup makes the closed property feel upgraded, documented and network-ready.</p></div></div>
+  <div class="bigline">Ask: ₹55 Lakhs minimum grant to build and pilot BHRATHA, with ₹30 Lakhs reserve recommended for speed-critical opportunities.</div>
+  <div class="slide-no">12</div>
+</section>
+
+<section class="slide compact">
+  <div class="eyebrow">Notes</div><h2>Assumptions used</h2>
+  <p class="small">This deck uses working assumptions for strategy, not legal or financial advice. The 7% commission is intentionally premium and must be contracted as a managed verification/transaction-readiness service with clear deliverables, because ordinary Indian brokerage rates are commonly far lower.</p>
+</section>
+
+</div>
+</body>
+</html>
